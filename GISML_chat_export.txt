@@ -1,0 +1,132 @@
+GIS-ML PROJECT – CONSOLIDATED CHAT EXPORT
+
+PART 1 — CHRONOLOGICAL SUMMARY OF THE CHAT
+
+1.  The project GIS‑ML was introduced as a web system intended to
+    synchronize an internal inventory with MercadoLibre.
+2.  Documentation tasks were requested including introductions,
+    explanations of UML diagrams, and system requirements.
+3.  A UML class diagram was discussed as part of the system
+    documentation.
+4.  A deployment diagram was requested and later converted to Mermaid
+    and PlantUML formats.
+5.  Additional architecture elements were added:
+    -   Web server / frontend
+    -   Backend API
+    -   SQL database
+    -   MercadoLibre external API
+    -   Optional logging server
+6.  Clarification was made that these diagrams represent the system
+    architecture.
+7.  A formal document structure was created including:
+    -   Introduction
+    -   Deployment diagram explanation
+    -   Conclusion
+8.  A full summary of the GIS‑ML discussion was requested.
+9.  Navigation maps for the application were created.
+10. Mermaid diagrams were generated to represent navigation between
+    pages.
+11. The reporting module was discussed and considered optional for
+    future versions.
+12. Navigation maps were updated accordingly.
+13. A document structure for presenting navigation maps was created
+    including:
+
+-   Introduction
+-   Navigation map
+-   Client requirements
+-   Requirements definition
+-   Definition of navigation maps
+-   Images
+-   Conclusion
+
+14. A second academic document was prepared regarding usability and
+    accessibility for the interface design.
+15. A research proposal structure was requested.
+16. Sections for research methodology and information gathering were
+    prepared.
+17. Instruments for data collection (interview and requirement analysis)
+    were drafted.
+18. A master prompt describing the entire GIS‑ML system was created.
+19. The user requested exporting the complete chat knowledge into TXT
+    format.
+
+PART 2 — GIS‑ML PROJECT KNOWLEDGE BASE
+
+PROJECT NAME GIS‑ML (Gestión de Inventario Sincronizado con
+MercadoLibre)
+
+GENERAL DESCRIPTION GIS‑ML is a web application designed to synchronize
+a company’s internal inventory with MercadoLibre automatically. The
+system reduces manual updates, prevents selling products without stock,
+and ensures inventory consistency.
+
+MAIN OBJECTIVE Automate the synchronization of product inventory between
+an internal system and MercadoLibre.
+
+SYSTEM PURPOSE Avoid manual inventory updates and reduce operational
+errors in e‑commerce environments.
+
+CORE FEATURES - Automatic inventory synchronization - MercadoLibre API
+integration - Product kit management - User authentication and
+authorization - System logging and monitoring - Accessible and usable
+web interface
+
+MAIN MODULES 1. Authentication module 2. Dashboard module 3. Inventory
+management 4. Product kit management 5. MercadoLibre integration 6.
+System configuration
+
+USER ROLES Administrator Operator
+
+TECHNOLOGY STACK Frontend: React + HTML + CSS
+
+Backend: Node.js + Express
+
+Database: SQL (PostgreSQL or MySQL)
+
+External Integration: MercadoLibre API
+
+Development Tools: VS Code Postman Git Browser developer tools
+
+UML DIAGRAMS CREATED - Use case diagrams - Class diagram - Deployment
+diagram - Navigation maps - Authentication flow map
+
+DEPLOYMENT ARCHITECTURE Nodes included in the deployment diagram:
+
+User (Browser) Frontend Server (React / Nginx) Backend API (Node.js)
+Database Server (SQL) Optional Logging Server External MercadoLibre API
+MercadoLibre Web Platform
+
+NAVIGATION MAPS 1. Authentication flow Login Register Password recovery
+Dashboard
+
+2.  System navigation Dashboard Inventory module Kit management module
+    Configuration module MercadoLibre integration module
+
+FUNCTIONAL REQUIREMENTS - Update inventory automatically - Manage
+product kits - Authenticate users - Record system logs - Integrate with
+MercadoLibre API - Provide a dashboard interface
+
+NON‑FUNCTIONAL REQUIREMENTS - Security and session control -
+Accessibility compliance (WCAG guidelines) - High usability - Scalable
+architecture - Reliable synchronization processes
+
+RESEARCH COMPONENT The academic research component includes:
+
+Research proposal Problem statement Research question Objectives
+Methodology Population and sample Information collection instruments
+
+DATA COLLECTION INSTRUMENT Technique: Semi‑structured interview
+
+Instrument: Requirement gathering questionnaire
+
+Purpose: Identify business needs, inventory processes, and integration
+requirements with MercadoLibre.
+
+CONCLUSION GIS‑ML is conceived as a scalable integration platform that
+connects internal inventory systems with MercadoLibre through automated
+synchronization processes. The project combines software engineering
+practices, UML modeling, usability design, and research methodology to
+produce a functional and academically structured software solution.
+
+END OF FILE
